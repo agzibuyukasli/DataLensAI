@@ -1,0 +1,43 @@
+# Local caches, browser profiles and verification output
+.local/
+.setup/
+**/bin/
+**/obj/
+**/TestResults/
+**/coverage/
+*.trx
+*.log
+.vs/
+*.user
+*.suo
+
+# Frontend generated output
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Local environment/configuration; commit safe examples only
+.env
+.env.*
+*.env
+!.env.example
+/DataLensAI.Api/appsettings.*.json
+!/DataLensAI.Api/appsettings.Development.example.json
+
+# Request buffers, database backups and private keys
+.upload-temp/
+*.mdf
+*.ldf
+*.bak
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Only the four supplied synthetic CSV fixtures belong in the repository
+/Dataset/*
+!/Dataset/anomaly-test.csv
+!/Dataset/datalens-pca-test.csv
+!/Dataset/student-performance.csv
+!/Dataset/student-quality-test.csv

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <title>DataLens AI</title>
+  <style>.frame{stroke:#0F172A}.blue{stroke:#0369A1}.purple{stroke:#6366F1}.point{fill:#0D9488}@media(prefers-color-scheme:dark){.frame,.blue{stroke:#38BDF8}.purple{stroke:#818CF8}.point{fill:#2DD4BF}}</style>
+  <rect class="frame" x="1.5" y="1.5" width="13" height="13" rx="3" stroke-width="1.5"/>
+  <path class="blue" d="M4.5 6H10" stroke-width="1.5" stroke-linecap="round"/>
+  <path class="purple" d="M4.5 10H11.5" stroke-width="1.5" stroke-linecap="round"/>
+  <circle class="point" cx="11.5" cy="10" r="1.6"/>
+</svg>

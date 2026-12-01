@@ -1,0 +1,4 @@
+"file","route","sha256","bytes","status","localImports","imageJsonFetch","menuChange"
+"DataLensAI.Web/src/pages/(main)/pages/empty/page.tsx","/pages/empty","907531f532c16309927d9f627465ca3c3ab99f009daab6cb68661c8961fce3db","418","proposed-only-no-deletion","","none found","remove only the corresponding menu item; no App/main/layout/theme changes"
+"DataLensAI.Web/src/pages/(main)/uikit/formlayout/page.tsx","/uikit/formlayout","94b51d814226c464f4d823637f3cac112004588ace4f6b16b04f661cc4cba512","6377","proposed-only-no-deletion","","none found","remove only the corresponding menu item; no App/main/layout/theme changes"
+"DataLensAI.Web/src/pages/(main)/uikit/message/page.tsx","/uikit/message","8fcffcff6bbe94ec59692b9be3afa6b4d38d12ef9d5ae35b16db2483ed2362f8","5183","proposed-only-no-deletion","","none found","remove only the corresponding menu item; no App/main/layout/theme changes"

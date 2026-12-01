@@ -1,0 +1,9 @@
+StudentId,Age,AttendanceRate,StudyHours,ExamScore,Department
+1001,20,90,4,85,Software
+1002,21,75,3,,Business
+1003,22,95,6,92,Software
+1003,22,95,6,92,Software
+1004,19,60,,55,Economics
+1005,23,88,5,81,
+1006,20,72,3,67,Software
+1007,21,98,7,96,Economics

@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/primefaces/sakai-react",
+  "revision": "cef0db541432b7fad962a72e7ee2fbbb187500dd",
+  "templateVersion": "10.1.0",
+  "license": "MIT",
+  "retained": ["dashboard and demo pages", "layout", "sidebar and menus", "SCSS", "public demo assets"],
+  "excluded": ["Next.js layouts and metadata", "Next.js configuration", "Next.js dependencies", "upstream lockfile"],
+  "themeSource": "primereact@10.9.9/resources/themes",
+  "adaptations": ["React Router navigation", "Vite entry and routing", "React 19 nodeRef for menu transitions", "Sass module syntax preserving original CSS rules", "PrimeReact 10.9.9 compatible demo types and theme assets"]
+}
